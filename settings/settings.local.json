@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:api.anthropic.com)",
+      "Bash(/c/Users/DELL/cst_ai_platform/.venv/Scripts/python.exe /c/Users/DELL/cst_ai_platform/scripts/status.py)",
+      "Bash(py -3.13 digitize_fig10.py)",
+      "Bash(py -3.13 -m pip install --quiet matplotlib)",
+      "Bash(py -3.13 -c ' *)",
+      "Bash(py -3.13 smooth_plot_fig10.py)",
+      "Bash(mv digitize_fig10.py \"order01/papers/2023_liu_phased_dra_cma_array/digitize_fig10.py\")",
+      "Bash(py -3.13 \"order01/papers/2023_liu_phased_dra_cma_array/digitize_fig10.py\")",
+      "Bash(py -3.11 build.py)",
+      "Bash(py -3.11 -m pip install --quiet pyyaml numpy)",
+      "Bash(py -3.11 -c \"import yaml,numpy; print\\('yaml+numpy ok'\\)\")",
+      "Bash(py -3.11 build.py --run-solver)",
+      "Bash(py -3.13 compare_phase1a.py)",
+      "Bash(py -3.11 build_phase1b.py)",
+      "Bash(py -3.11 build_phase1b.py --run-solver)",
+      "Bash(py -3.11 build_phase1b.py --extract-only)",
+      "Bash(py -3.13 compare_phase1b.py)",
+      "Bash(py -3.11 -c ' *)",
+      "Bash(py -3.11 build_phase2.py --probe)"
+    ]
+  }
+}

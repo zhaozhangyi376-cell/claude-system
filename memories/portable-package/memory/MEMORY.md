@@ -1,0 +1,2 @@
+- [每次任务完成后更新 CLAUDE.md 与 knowledge.md](workflow_claude_md_knowledge_md.md) — cst_ai_platform 项目硬约定,跨会话衔接 + 知识沉淀
+- [cst_ai_platform 项目专门服务 CST](project_cst_only.md) — 不做 HFSS 对标,不抽象多仿真器后端

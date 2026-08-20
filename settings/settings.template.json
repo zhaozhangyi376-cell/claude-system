@@ -1,0 +1,16 @@
+{
+  "env": {
+    "ANTHROPIC_AUTH_TOKEN": "${ANTHROPIC_AUTH_TOKEN}",
+    "ANTHROPIC_BASE_URL": "https://api.moonshot.cn/anthropic",
+    "ANTHROPIC_DEFAULT_FABLE_MODEL": "kimi-k3-code[1M]",
+    "ANTHROPIC_DEFAULT_FABLE_MODEL_NAME": "kimi-k3-code",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "kimi-k2.7-code",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "kimi-k2.7-code",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL_NAME": "kimi-k2.7-code",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "kimi-k2.7-code",
+    "ANTHROPIC_MODEL": "kimi-k2.7-code"
+  },
+  "model": "opus",
+  "effortLevel": "max",
+  "theme": "auto"
+}
